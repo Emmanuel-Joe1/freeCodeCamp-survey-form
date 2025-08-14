@@ -1,0 +1,51 @@
+textarea {
+    height:100px;
+    width:400px;
+}
+fieldset {
+    border: 0;
+}
+h1 {
+    text-align: center;
+}
+p {
+    text-align: center;
+}
+form {
+    background-color: darkblue;
+    max-width: 500px;
+    background-color: #1b1b32;
+    margin: 0 auto;
+    padding: 10px 10px;
+}
+body {
+    font-family: sans-serif;
+    font-size: 19px;
+    background-color: rgb(58, 58, 158);
+   color: white;
+}
+p {
+    font-family: italic;
+}
+input, select, button {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 0px;
+    height: 2em;
+    width: 100%;
+    padding-left: 3px;
+    border-color: black;
+    border-width: 1px;
+    border-radius: 25px;
+}
+input[type="radio"], input[type="checkbox"]{
+    width: unset;
+    display: inline;
+}
+label {
+    display: block;
+}
+button {
+    background-color: rgb(23, 154, 23);
+    color: white;
+}
